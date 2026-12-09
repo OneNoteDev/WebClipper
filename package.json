@@ -25,7 +25,7 @@
         "@types/pdf": "0.0.31",
         "cssnano": "8.0.1",
         "del": "8.0.1",
-        "esbuild": "0.28.0",
+        "esbuild": "0.28.1",
         "eslint": "10.4.0",
         "file-exists": "5.0.1",
         "gulp": "5.0.1",
