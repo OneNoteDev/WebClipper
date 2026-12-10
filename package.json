@@ -23,7 +23,7 @@
         "@mozilla/readability": "^0.6.0",
         "@types/chrome": "0.1.42",
         "@types/pdf": "0.0.31",
-        "cssnano": "8.0.1",
+        "cssnano": "10.1.0",
         "del": "8.0.1",
         "esbuild": "0.28.0",
         "eslint": "10.4.0",
